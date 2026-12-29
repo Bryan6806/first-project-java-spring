@@ -58,7 +58,7 @@ Or from a terminal in the project folder (Windows):
 .\mvnw.cmd spring-boot:run
 ```
 
-![Application started on port 8080](screenshotsjava/03-tomcat-started.png)
+![Application started on port 8080](screenshotsjava/03-tomcat-started.png.png)
 
 ---
 
@@ -80,7 +80,7 @@ first-project-java-spring/
             └── greeting.html                        ← Thymeleaf view
 ```
 
-![Project structure in IntelliJ IDEA](screenshotsjava/02-project-structure.png)
+![Project structure in IntelliJ IDEA](screenshotsjava/02-project-structure.png.png)
 
 Files in `static/` are sent to the browser as they are, and the folder name is not part of the address: `static/images/vistula.png` is available at `/images/vistula.png`. Files in `templates/` are processed by Thymeleaf before they are sent.
 
@@ -118,7 +118,7 @@ public class HelloController {
 
 ### Endpoint 1: plain text from `/`
 
-![Text returned by the hello() method](screenshotsjava/04-hello-root.png)
+![Text returned by the hello() method](screenshotsjava/04-hello-root.png.png)
 
 ---
 
@@ -177,7 +177,7 @@ This is the **MVC** pattern in practice:
 
 The name from the address appears in the first line, and the Vistula logo is loaded from the `static` folder:
 
-![Hello, Bryan! with the Vistula logo](screenshotsjava/07-greeting-name.png)
+![Hello, Bryan! with the Vistula logo](screenshotsjava/07-greeting-name.png.png)
 
 Without `?name=...` (`http://localhost:8080/greeting`), the same page shows **Hello, World!**, because `defaultValue = "World"` is used.
 
